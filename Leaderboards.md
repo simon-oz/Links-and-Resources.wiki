@@ -1,4 +1,6 @@
 
+[AlpacaEval](https://tatsu-lab.github.io/alpaca_eval/) - An Automatic Evaluator for Instruction-following Language Models
+
 [GLUE & SuperGLUE](https://gluebenchmark.com/leaderboard) - NLP tasks evaluation ranking
 
 [HumanEval Code](https://paperswithcode.com/sota/code-generation-on-humaneval) - Code Generation on HumanEval
